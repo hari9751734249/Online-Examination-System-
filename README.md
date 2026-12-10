@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040106
+# Name: HARI V
+# Date: 10-12-2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="959" height="502" alt="Screenshot 2026-12-01 133844" src="https://github.com/user-attachments/assets/3578f6fb-cd37-4166-88d7-34c6ec34ee76" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="951" height="503" alt="Screenshot 2026-12-01 115321" src="https://github.com/user-attachments/assets/eea1092e-1154-46e2-99e7-818110e4cd98" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="945" height="495" alt="Screenshot 2026-12-01 120132" src="https://github.com/user-attachments/assets/7f4f9106-270d-422b-bdff-26a8c8e209f3" />
 
 
 # PACKAGE DIAGRAM:
@@ -78,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="945" height="491" alt="Screenshot 2026-12-01 120511" src="https://github.com/user-attachments/assets/6b1b9daa-e4f7-4bee-b58a-b361a8016688" />
 
 
 
@@ -95,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="947" height="490" alt="Screenshot 2026-12-01 114419" src="https://github.com/user-attachments/assets/927e1f50-08b7-4528-9bfb-4fb8dfa8c749" />
 
 
 
@@ -117,6 +122,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="959" height="505" alt="Screenshot 2026-12-01 134636" src="https://github.com/user-attachments/assets/0c07d2a3-b0c2-4dc5-8b98-a100298433ea" />
 
 
 
@@ -125,3 +131,4 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 Thus the project to develop Online Examination system was developed using Star UML Software is done successfully.
 
+](https://github.com/hari9751734249/Course-and-Exam-Registration-Systems-.git)
